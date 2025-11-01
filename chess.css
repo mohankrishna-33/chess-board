@@ -1,0 +1,43 @@
+
+    .meru{
+        margin-left: 350px;
+        margin-right: 350px;
+        border: solid 15px rgb(51, 22, 8);
+    }
+        
+        .nuvvu {
+            display: flex;
+
+        }
+        .nenu{
+            display: flex;
+        }
+
+        .white {
+            background-color: rgb(248, 202, 162);
+            height: 80px;
+            width: 80px;
+             border: solid 1px;
+
+
+        }
+
+        .black {
+            background-color: rgb(145, 76, 27);
+            height: 80px;
+            width: 80px;
+              border: solid 1px;
+              font-size: 30px;
+
+        }
+        .white{
+             font-size: 70px;
+              justify-content: center;
+       align-items: center;
+              }
+              .black{
+                 font-size: 70px;
+       justify-content: center;
+       align-items: center;
+              }
+        
